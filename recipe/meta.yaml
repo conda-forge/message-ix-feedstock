@@ -1,14 +1,14 @@
 {% set name = "message-ix" %}
 {% set name_ = "message_ix" %}
-{% set version = "3.11.1" %}
-{% set hash = "12dab141f542d766f0e77ebfa29011bb3668e03af9e8873511fe3c1b3e288810" %}
+{% set version = "3.12.0" %}
+{% set hash = "81b7b4d052132f4e695f6878698dcea59340a2384c643c71f961f40f39770ea4" %}
 
 package:
   name: {{ name }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name_ }}/{{ name_ }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name_ }}/{{ name_ }}-{{ version }}.tar.gz
   sha256: {{ hash }}
 
 build:
