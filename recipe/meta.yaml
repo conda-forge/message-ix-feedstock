@@ -61,5 +61,6 @@ about:
 
 extra:
   recipe-maintainers:
-    - khaeru
-    - glatterf42
+    # NB These are temporary maintainers as of 2026-12-30
+    - danielhuppmann
+    - phackstock
